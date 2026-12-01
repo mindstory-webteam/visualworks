@@ -42,11 +42,13 @@ const Portfolio = () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     };
 
-    const filteredData = portfolioData.filter(item => {
-        const categoryMatch = filter === 'all' || item.category === filter;
-        const industryMatch = industryFilter === 'all' || item.industry === industryFilter;
-        return categoryMatch && industryMatch;
-    });
+    const filteredData = portfolioData
+        .filter(item => {
+            const categoryMatch = filter === 'all' || item.category === filter;
+            const industryMatch = industryFilter === 'all' || item.industry === industryFilter;
+            return categoryMatch && industryMatch;
+        })
+        .reverse();
 
     const activeIndustryLabel = industries.find(i => i.value === industryFilter)?.label;
     const activeCategoryLabel = filter === 'all' ? 'All Works' : categories.find(c => c.value === filter)?.label;
