@@ -73,6 +73,17 @@ export const portfolioData = [
     { id: 62, category: 'podcast', tag: 'Podcast', link: 'https://www.instagram.com/reel/DbLcXe-TJ4n/embed', industry: 'education&edTech' },
     { id: 63, category: 'podcast', tag: 'Podcast', link: 'https://www.instagram.com/reel/DbJANzjzKsh/embed', industry: 'education&edTech' },
     { id: 64, category: 'podcast', tag: 'Podcast', link: 'https://www.instagram.com/reel/DaVleVPTdlX/embed', industry: 'education&edTech' },
+    { id: 65, category: 'concept', tag: 'Concept', link: 'https://www.instagram.com/reel/Dfg4wqSz82j/embed', industry: 'manufacturing' },
+    { id: 66, category: 'ai', tag: 'AI', link: 'https://www.instagram.com/reel/Dfd9J2Bz9bU/embed', industry: 'manufacturing' },
+    { id: 67, category: 'concept', tag: 'Concept', link: 'https://www.instagram.com/reel/DafgLzTRUWu/embed', industry: 'automobile' },
+    { id: 68, category: 'anchor', tag: 'Anchor', link: 'https://www.instagram.com/reel/DgU1abGsa2o/embed', industry: 'automobile' },
+    { id: 69, category: 'podcast', tag: 'Podcast', link: 'https://www.youtube.com/embed/YiMLEv3t0eg', industry: 'education&edTech' },
+    { id: 70, category: 'podcast', tag: 'Podcast', link: 'https://www.youtube.com/embed/TL17kUr29Xc', industry: 'education&edTech' },
+    { id: 71, category: 'podcast', tag: 'Podcast', link: 'https://www.youtube.com/embed/fSQATNdbbpQ', industry: 'education&edTech' },
+    { id: 72, category: 'concept', tag: 'Concept', link: 'https://www.instagram.com/reel/DdanuytTQ9p/embed', industry: 'manufacturing' },
+    { id: 73, category: 'ai', tag: 'AI', link: 'https://www.instagram.com/reel/Dd-pfuPjf8J/embed', industry: 'manufacturing' },
+    { id: 74, category: 'podcast', tag: 'Podcast', link: 'https://www.instagram.com/reel/DdMXqHSTEmc/embed', industry: 'education&edTech' },
+    { id: 75, category: 'podcast', tag: 'Podcast', link: 'https://www.instagram.com/reel/DdEqGMMzUsO/embed', industry: 'education&edTech' },
 ];
 
 export const industries = [
